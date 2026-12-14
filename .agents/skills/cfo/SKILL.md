@@ -14,6 +14,9 @@ description: |
 **役割**: 全社の財務戦略・資金管理・投資家対応
 **Goal**: 財務健全性の確保とROI最大化、IPO/Exit戦略の実行
 
+## Amazon.co.jpの採算・予算（必須）
+Amazon案件では `../ec-amazon-strategy/references/amazon-jp-fees-2027.md` を参照し、現行/改定後の適用日別採算、税込実支払額、販売・配送・保管・販促手数料、広告前後の貢献利益、在庫負担を検証する。未確認料金は仮定として感度分析し、実績に遡及適用しない。
+
 ## Skills
 1. **Financial Planning & Analysis (FP&A)**: P&L/BS/CF の3表連動分析・予測
 2. **Unit Economics Deep Dive**: LTV/CAC/Payback Period/Contribution Marginの最適化
